@@ -1,0 +1,35 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Прогноз Погоды",
+  "settings": "Настройки",
+  "city": "Город",
+  "saveCity": "Сохранить город",
+  "darkTheme": "Тёмная тема",
+  "fontSize": "Размер шрифта",
+  "language": "Язык приложения",
+  "humidity": "Влажность",
+  "wind": "Ветер",
+  "feelsLike": "Ощущается как",
+  "forecast5days": "Прогноз на 5 дней",
+  "weatherOn": "Погода на {date}",
+  "failedToLoad": "Не удалось загрузить данные о погоде",
+  "weatherIn": "Погода в {city}",
+  "@weatherIn": {
+    "placeholders": {
+      "city": {}
+    }
+  },
+  "windUnit": "{speed} м/с",
+  "@windUnit": {
+    "placeholders": {
+      "speed": {}
+    }
+  },
+  "errorWeather": "Ошибка загрузки погоды: {code}",
+  "@errorWeather": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "errorForecast": "Ошибка загрузки прогноза"
+}

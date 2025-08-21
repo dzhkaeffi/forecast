@@ -1,0 +1,35 @@
+{
+  "@@locale": "et",
+  "appTitle": "Ilmarakendus",
+  "settings": "Seaded",
+  "city": "Linn",
+  "saveCity": "Salvesta linn",
+  "darkTheme": "Tume teema",
+  "fontSize": "Fondi suurus",
+  "language": "Rakenduse keel",
+  "humidity": "Õhuniiskus",
+  "wind": "Tuul",
+  "feelsLike": "Tundub nagu",
+  "forecast5days": "5-päeva prognoos",
+  "weatherOn": "Ilm {date}",
+  "failedToLoad": "Ilmateate laadimine ebaõnnestus",
+  "weatherIn": "Ilm linnas {city}",
+  "@weatherIn": {
+    "placeholders": {
+      "city": {}
+    }
+  },
+  "windUnit": "{speed} m/s",
+  "@windUnit": {
+    "placeholders": {
+      "speed": {}
+    }
+  },
+  "errorWeather": "Ilmateate laadimine ebaõnnestus: {code}",
+  "@errorWeather": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "errorForecast": "Prognoosi laadimine ebaõnnestus"
+}

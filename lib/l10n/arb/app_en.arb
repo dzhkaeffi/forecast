@@ -1,0 +1,35 @@
+{
+  "@@locale": "en",
+  "appTitle": "Weather App",
+  "settings": "Settings",
+  "city": "City",
+  "saveCity": "Save City",
+  "darkTheme": "Dark Theme",
+  "fontSize": "Font Size",
+  "language": "App Language",
+  "humidity": "Humidity",
+  "wind": "Wind",
+  "feelsLike": "Feels Like",
+  "weatherOn": "Weather on {date}",
+  "forecast5days": "5-day Forecast",
+  "failedToLoad": "Failed to load weather data",
+  "weatherIn": "Weather in {city}",
+  "@weatherIn": {
+    "placeholders": {
+      "city": {}
+    }
+  },
+  "windUnit": "{speed} m/s",
+  "@windUnit": {
+    "placeholders": {
+      "speed": {}
+    }
+  },
+  "errorWeather": "Failed to load weather: {code}",
+  "@errorWeather": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "errorForecast": "Failed to load forecast"
+}
